@@ -11,6 +11,6 @@ describe("Logos", () => {
 
   it("names the section", () => {
     render(<Logos />);
-    expect(screen.getByRole("heading", { level: 2, name: "Past sponsors and partners." })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 2, name: "Join past sponsors and partners." })).toBeInTheDocument();
   });
 });

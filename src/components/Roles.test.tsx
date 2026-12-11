@@ -16,10 +16,10 @@ describe("Roles", () => {
     render(<Roles />);
     expect(screen.getByRole("heading", { level: 2, name: "Ways to get involved." })).toBeInTheDocument();
     expect(
-      screen.getByText("Every package includes sending mentors and judges. Higher tiers add more ways to take part."),
+      screen.getByText("Choose how you want to take part. We'll help you put together a sponsorship that fits your goals."),
     ).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "Run a workshop" })).toBeInTheDocument();
-    expect(screen.getByText("Platinum and up")).toBeInTheDocument();
+    expect(screen.getByText("Teaching")).toBeInTheDocument();
   });
 
   it("pins the photos as a full-screen triptych on wide screens", () => {

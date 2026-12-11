@@ -11,7 +11,7 @@ describe("Weekend", () => {
 
   it("describes each moment plainly", () => {
     render(<Weekend />);
-    expect(screen.getByText("Each team presents its project to the judges.")).toBeInTheDocument();
+    expect(screen.getByText("Teams demo what they built. Your judges see firsthand how these students think and solve problems.")).toBeInTheDocument();
   });
 
   it("describes each photo instead of repeating its title", () => {

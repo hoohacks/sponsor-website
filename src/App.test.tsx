@@ -21,14 +21,14 @@ describe("App", () => {
   it.skip("pre-fills the message after Ask about Gold (sponsor packages hidden for now)", async () => {
     render(<App />);
     await userEvent.click(screen.getByRole("link", { name: "Ask about Gold" }));
-    expect(screen.getByLabelText(/^Questions or comments/)).toHaveValue("We're interested in the Gold tier.");
+    expect(screen.getByLabelText(/^What would you like to do/)).toHaveValue("We're interested in the Gold tier.");
   });
 
   it("invites sponsors to get in touch, plainly", () => {
     render(<App />);
-    expect(screen.getByRole("heading", { name: "Get in touch." })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Let's talk." })).toBeInTheDocument();
     expect(
-      screen.getByText("Tell us about your company and what you're interested in. The sponsorship team will reply by email."),
+      screen.getByText("Tell us a bit about your company and what you'd like to do at HooHacks. Our sponsorship team will get back to you by email."),
     ).toBeInTheDocument();
   });
 

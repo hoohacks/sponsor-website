@@ -111,17 +111,17 @@ export type Photo =
 
 // Times from the HooHacks 2026 schedule (March 21–22). Update with each season's schedule.
 export const weekend: { photo: Photo; alt: string; day: string; time: string; title: string; body: string }[] = [
-  { photo: "hall", alt: "Hundreds of students in a lecture hall watching the opening presentation", day: "Saturday", time: "10:30 AM", title: "Opening ceremony", body: "Everyone meets in the lecture hall. Sponsors can introduce themselves and their challenges." },
-  { photo: "fair-crowd", alt: "Students crowding around sponsor banners at the sponsorship fair", day: "Saturday", time: "3:00 PM", title: "Sponsorship fair", body: "Students visit sponsor tables to ask about jobs, internships, and the tools they can use." },
-  { photo: "late-night", alt: "A team smiling around a table of laptops late at night", day: "Overnight", time: "12:00 AM", title: "Heads down", body: "Teams work through the night, and mentors help them when they get stuck." },
-  { photo: "judging", alt: "A student demoing a project on a monitor to a group of judges", day: "Sunday", time: "1:30 PM", title: "Judging", body: "Each team presents its project to the judges." },
-  { photo: "winners-stage", alt: "Winners on stage holding their prizes", day: "Sunday", time: "5:00 PM", title: "Closing ceremony", body: "Winners are announced on stage, including the sponsor prizes." },
+  { photo: "hall", alt: "Hundreds of students in a lecture hall watching the opening presentation", day: "Saturday", time: "10:30 AM", title: "Opening ceremony", body: "The weekend starts with every hacker in one room. Introduce your team and the challenge you want them to take on." },
+  { photo: "fair-crowd", alt: "Students crowding around sponsor banners at the sponsorship fair", day: "Saturday", time: "3:00 PM", title: "Sponsorship fair", body: "Students stop by your table to ask about internships, full-time roles, and the tools you build." },
+  { photo: "late-night", alt: "A team smiling around a table of laptops late at night", day: "Overnight", time: "12:00 AM", title: "Heads down", body: "Teams build through the night. Your mentors help them get unstuck and put your tools to work." },
+  { photo: "judging", alt: "A student demoing a project on a monitor to a group of judges", day: "Sunday", time: "1:30 PM", title: "Judging", body: "Teams demo what they built. Your judges see firsthand how these students think and solve problems." },
+  { photo: "winners-stage", alt: "Winners on stage holding their prizes", day: "Sunday", time: "5:00 PM", title: "Closing ceremony", body: "Winners are announced on stage, and you present your prize to the team that earned it." },
 ];
 
 export const roles: { photo: Photo; alt: string; title: string; body: string; tag: string }[] = [
-  { photo: "booth-chat", alt: "Sponsor representatives talking with a crowd of students", title: "Meet students", body: "Talk with students at the sponsorship fair, hand out swag, and follow up with the resume book.", tag: "Silver and up" },
-  { photo: "speaker", alt: "A speaker talking to a full lecture hall", title: "Run a workshop", body: "Teach a technical workshop, or give the keynote at Diamond.", tag: "Platinum and up" },
-  { photo: "award-handshake", alt: "A judge congratulating a winning team on stage", title: "Judge and award", body: "Send mentors and judges, sponsor a prize, or run a competition track at Diamond.", tag: "Every tier" },
+  { photo: "booth-chat", alt: "Sponsor representatives talking with a crowd of students", title: "Meet students", body: "Talk with students at the sponsorship fair, share what your team is working on, and stay in touch with the people you meet.", tag: "Recruiting" },
+  { photo: "speaker", alt: "A speaker talking to a full lecture hall", title: "Run a workshop", body: "Lead a hands-on workshop or give a talk, and show students what they can build with your tools.", tag: "Teaching" },
+  { photo: "award-handshake", alt: "A judge congratulating a winning team on stage", title: "Judge and award", body: "Send mentors and judges, sponsor a prize, or create a challenge of your own.", tag: "Mentoring" },
 ];
 
 /** Past sponsors. `ratio` is the trimmed logo's width / height, used for equal-area sizing. */

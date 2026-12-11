@@ -74,7 +74,7 @@ export function Hero() {
             </h1>
             <p className="hero__cite">Thomas Jefferson</p>
             <div className="hero__row">
-              <p>HooHacks is UVA's 24-hour hackathon. Sponsors meet students, mentor teams, run workshops, and award prizes.</p>
+              <p>HooHacks is UVA's 24-hour hackathon. Sponsor it to meet talented student builders, share your tools, and find your next hires.</p>
             </div>
           </div>
         </div>

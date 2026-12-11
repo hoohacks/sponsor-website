@@ -12,7 +12,7 @@ const HEAD = (
       Ways to get <br />
       involved.
     </h2>
-    <p className="sub">Every package includes sending mentors and judges. Higher tiers add more ways to take part.</p>
+    <p className="sub">Choose how you want to take part. We'll help you put together a sponsorship that fits your goals.</p>
   </>
 );
 

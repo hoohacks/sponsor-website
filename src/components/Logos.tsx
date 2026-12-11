@@ -51,7 +51,7 @@ export function Logos() {
       <Ridges seed={41} layers={5} drift="y" className="sponsors__ridges" />
       <div className="wrap" data-rise>
         <h2 id="sponsors-title">
-          Past sponsors <br />
+          Join past sponsors <br />
           and partners.
         </h2>
       </div>

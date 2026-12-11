@@ -7,9 +7,9 @@ export function Contact({ interest }: { interest: string | null }) {
     <section className="contact" id="contact" aria-labelledby="contact-title">
       <div className="wrap contact__grid">
         <div data-rise="left">
-          <h2 id="contact-title">Get in touch.</h2>
+          <h2 id="contact-title">Let's talk.</h2>
           <p className="sub contact__lede">
-            Tell us about your company and what you're interested in. The sponsorship team will reply by email.
+            Tell us a bit about your company and what you'd like to do at HooHacks. Our sponsorship team will get back to you by email.
           </p>
           <p className="contact__meta">
             Prefer email? <a href={`mailto:${event.email}`}>{event.email}</a>

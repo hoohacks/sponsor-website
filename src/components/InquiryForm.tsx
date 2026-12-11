@@ -69,7 +69,7 @@ export function InquiryForm({ interest }: Props) {
         <h3 ref={sentHeading} tabIndex={-1}>
           Message sent.
         </h3>
-        <p>Thanks for reaching out. The sponsorship team will reply to your email soon.</p>
+        <p>Thanks for reaching out. Our sponsorship team will get back to you soon.</p>
       </div>
     );
   }
@@ -106,7 +106,7 @@ export function InquiryForm({ interest }: Props) {
       {field("company", "Company", "text", "organization")}
       <div className="field" data-invalid={Boolean(errors.message)}>
         <label htmlFor={`${id}-message-input`}>
-          Questions or comments <span className="field__opt">(optional)</span>
+          What would you like to do at HooHacks? <span className="field__opt">(optional)</span>
         </label>
         <textarea
           id={`${id}-message-input`}

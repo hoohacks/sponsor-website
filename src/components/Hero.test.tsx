@@ -11,7 +11,7 @@ describe("Hero", () => {
   it("says what HooHacks is, leaving the sponsor buttons to the sticky block", () => {
     render(<Hero />);
     expect(
-      screen.getByText("HooHacks is UVA's 24-hour hackathon. Sponsors meet students, mentor teams, run workshops, and award prizes."),
+      screen.getByText("HooHacks is UVA's 24-hour hackathon. Sponsor it to meet talented student builders, share your tools, and find your next hires."),
     ).toBeInTheDocument();
     // The sponsor buttons live in the sticky block, not in the hero.
     expect(screen.queryByRole("link", { name: "Become a sponsor" })).toBeNull();
