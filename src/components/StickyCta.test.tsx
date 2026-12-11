@@ -25,10 +25,10 @@ describe("StickyCta", () => {
     document.body.innerHTML = "";
   });
 
-  it("links to the inquiry form and the packages", () => {
+  it("links to the inquiry form", () => {
     setup(0, 9000);
     expect(screen.getByRole("link", { name: "Become a sponsor", hidden: true })).toHaveAttribute("href", "#contact");
-    expect(screen.getByRole("link", { name: "See packages", hidden: true })).toHaveAttribute("href", "#tiers");
+    // expect(screen.getByRole("link", { name: "See packages", hidden: true })).toHaveAttribute("href", "#tiers"); (sponsor packages hidden for now)
   });
 
   it("shows from the start, on the hero", async () => {

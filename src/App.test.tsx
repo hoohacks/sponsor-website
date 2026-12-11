@@ -12,13 +12,13 @@ describe("App", () => {
       "stats",
       "weekend",
       "roles",
-      "tiers",
+      // "tiers", (sponsor packages hidden for now)
       "sponsors",
       "contact",
     ]);
   });
 
-  it("pre-fills the message after Ask about Gold", async () => {
+  it.skip("pre-fills the message after Ask about Gold (sponsor packages hidden for now)", async () => {
     render(<App />);
     await userEvent.click(screen.getByRole("link", { name: "Ask about Gold" }));
     expect(screen.getByLabelText(/^Questions or comments/)).toHaveValue("We're interested in the Gold tier.");
@@ -44,7 +44,7 @@ describe("App", () => {
     expect(rising("#weekend")).toBeGreaterThanOrEqual(10);
     // Ways to get involved runs its own pinned triptych on wide screens.
     expect(container.querySelectorAll("#roles .roles__slat")).toHaveLength(3);
-    expect(rising("#tiers")).toBeGreaterThanOrEqual(7);
+    // expect(rising("#tiers")).toBeGreaterThanOrEqual(7); (sponsor packages hidden for now)
     expect(rising("#sponsors")).toBeGreaterThanOrEqual(1);
     expect(rising("#contact")).toBeGreaterThanOrEqual(2);
   });

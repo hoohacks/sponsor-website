@@ -37,9 +37,11 @@ export function StickyCta() {
 
   return (
     <nav className="sticky-cta" aria-label="Sponsor HooHacks" data-show={show || undefined} inert={!show}>
+      {/* Sponsor packages are hidden for now.
       <a className="btn btn--ghost" href="#tiers">
         See packages
       </a>
+      */}
       <a className="btn" href="#contact">
         Become a sponsor
       </a>
